@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kanishk ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#333;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.97);
+    max-width:850px;
+    width:100%;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+    animation:fadeIn 1.5s ease;
+}
+
+h1{
+    text-align:center;
+    color:#ff4d6d;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.heart{
+    text-align:center;
+    font-size:70px;
+    animation:beat 1s infinite;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d6d;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.open-btn{
+    display:block;
+    margin:20px auto;
+}
+
+.letter{
+    display:none;
+    margin-top:25px;
+    line-height:1.9;
+    animation:fadeIn 1s ease;
+}
+
+.video-container{
+    margin-top:20px;
+}
+
+video{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.final-message{
+    display:none;
+    margin-top:30px;
+    text-align:center;
+    font-size:1.3rem;
+    color:#ff4d6d;
+    font-weight:bold;
+    animation:fadeIn 1s ease;
+}
+
+.floating-heart{
+    position:fixed;
+    color:white;
+    pointer-events:none;
+    animation:floatUp linear forwards;
+}
+
+@keyframes beat{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:0.8;
+    }
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>Dear Kanishk</h1>
+
+<p class="subtitle">
+A little piece of my heart, made with love by Roshitha ❤️
+</p>
+
+<button class="open-btn" onclick="openLetter()">
+Open My Heart 💌
+</button>
+
+<div class="letter" id="letter">
+
+<h2 style="color:#ff4d6d; margin-bottom:15px;">
+I'm Sorry ❤️
+</h2>
+
+<p>
+Dear Kanishk,
+<br><br>
+
+These 5 months with you have been some of the happiest moments of my life.
+
+I know there are times when my actions or words annoy you and make you upset. Sometimes I react without thinking, and sometimes I don't realize how my behavior affects you until later.
+
+I want you to know that I never intentionally want to hurt you.
+
+You are someone I deeply care about, and when I see that I've upset you, it hurts me too because you mean so much to me.
+
+Thank you for being patient with me, for caring about me, and for standing beside me through my flaws and mistakes.
+
+I am sorry for the moments when I made things difficult for you.
+
+I promise to keep learning, growing, and becoming better—not just for us, but because you deserve the best version of me.
+
+No matter what happens, I cherish every conversation, every laugh, every memory, and every moment we have shared together.
+
+Thank you for being you.
+
+I love you more than words can explain. ❤️
+</p>
+
+<h3 style="margin-top:30px;color:#ff4d6d;">
+A Special Video For You ❤️
+</h3>
+
+<p style="margin-top:10px;color:#555;">
+Every moment with you is a memory I never want to lose. ❤️
+</p>
+
+<div class="video-container">
+    <video controls autoplay muted loop>
+        <source src="WhatsApp Video 2026-07-09 at 11.26.47.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<div style="text-align:center;">
+    <button style="margin-top:25px;" onclick="forgiveMe()">
+        Will You Forgive Me? 🥺❤️
+    </button>
+</div>
+
+<div class="final-message" id="finalMessage">
+    ❤️ Thank You For Reading This ❤️
+    <br><br>
+    Kanishk, you are incredibly special to me.
+    <br>
+    I hope this little website shows how much I care.
+    <br><br>
+    With all my love,
+    <br>
+    <strong>Roshitha ❤️</strong>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<script>
+function openLetter(){
+    document.getElementById("letter").style.display = "block";
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
+}
+
+function forgiveMe(){
+    document.getElementById("finalMessage").style.display = "block";
+}
+
+function createHeart(){
+    const heart = document.createElement("div");
+
+    heart.classList.add("floating-heart");
+    heart.innerHTML = "❤";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    heart.style.animationDuration = (Math.random() * 4 + 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 9000);
+}
+
+setInterval(createHeart, 350);
+</script>
+
+</body>
+</html>
